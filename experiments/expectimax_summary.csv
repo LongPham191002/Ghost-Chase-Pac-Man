@@ -1,0 +1,3 @@
+behavior,episodes,wins,losses,timeouts,win_rate_percent,average_score,average_turns,average_decision_time,average_decision_nodes
+CHASE,30,0,0,30,0.0,-20,500,0.024020762145866778,9.214
+RANDOM,30,22,0,8,73.33333333333333,252.96666666666667,281.3666666666667,0.028983227947957352,7.696076009231053
